@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="{{ url_for('dashboard') }}">Home</a>
+            <a href="{{ url_for('prediction') }}">Predict</a>
+            <a href="{{ url_for('disease') }}">Disease</a>
+            <a href="{{ url_for('symptoms') }}">Symptoms</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </nav>
+    </header>
+
+    <section class="dashboard-container">
+        <h1>Admin Dashboard</h1>
+
+        <!-- Project Info -->
+        <div class="project-info">
+            <h2>About This Project</h2>
+            <p>
+                This Sleep Disorder Prediction System uses Machine Learning to predict whether an individual
+                might have Insomnia or Sleep Apnea based on input health parameters such as age, sleep duration,
+                stress level, heart rate, and daily steps. It helps users monitor their sleep health and take 
+                preventive measures for a healthier lifestyle.
+            </p>
+        </div>
+
+        <!-- Sleep Disorder Info -->
+        <div class="sleep-info">
+            <h2>About Sleep Disorders</h2>
+            <p>
+                Sleep disorders are conditions that disrupt normal sleep patterns, significantly impacting physical 
+                and mental health by hindering restorative processes and causing daytime impairment. Key issues include 
+                difficulty falling asleep, staying asleep, or experiencing restless, unrefreshing sleep, which can lead 
+                to serious complications such as heart disease, diabetes, obesity, depression, anxiety, and poor 
+                concentration. Proper diagnosis and treatment from healthcare providers are crucial, as sleep disorders 
+                can affect overall quality of life, safety, and long-term health.
+            </p>
+
+            <h3>Why is Sleep Important?</h3>
+            <ul>
+                <li><strong>Restoration and Repair:</strong> During sleep, the brain and body perform vital tasks to restore 
+                    physical and mental health, process information, and prepare for the next day.</li>
+                <li><strong>Cognitive Function:</strong> Adequate sleep is essential for learning, memory consolidation, 
+                    problem-solving, and maintaining focus and concentration.</li>
+                <li><strong>Physical Health:</strong> Good sleep supports heart and brain health and is linked to a reduced 
+                    risk of cardiovascular diseases, high blood pressure, and diabetes.</li>
+                <li><strong>Emotional Well-being:</strong> Sleep plays a crucial role in regulating mood and can prevent 
+                    or exacerbate mental health issues like depression and anxiety.</li>
+            </ul>
+        </div>
+
+        
+
+    
+        <!-- Disclaimer Box on Dashboard -->
+        <div class="disclaimer-dashboard">
+            <button class="toggle-btn" onclick="toggleDisclaimer()">Show Disclaimer</button>
+            <div id="disclaimer-content" class="disclaimer-content">
+                <p>
+                    The Sleep Disorder Prediction System is intended for educational and informational purposes only. 
+                    It is not a substitute for professional medical advice, diagnosis, or treatment. Users should consult 
+                    qualified healthcare providers for concerns regarding sleep disorders or other health conditions. 
+                    The developers are not responsible for any decisions or actions taken based on the predictions or 
+                    information provided by this application.
+                </p>
+            </div>
+        </div>
+
+        <script>
+            function toggleDisclaimer() {
+                var content = document.getElementById("disclaimer-content");
+                if (content.style.display === "none" || content.style.display === "") {
+                    content.style.display = "block";
+                } else {
+                    content.style.display = "none";
+                }
+            }
+        </script>
+    </section>
+</body>
+</html>

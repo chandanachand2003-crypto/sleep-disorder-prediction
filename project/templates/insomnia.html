@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Insomnia Disorder</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; }
+    .disease-container { 
+        max-width: 1000px; 
+        margin: 40px auto; 
+        padding: 30px; 
+        background: #f0fff0; /* pale pista green */
+        border-radius: 12px; 
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .disease-container img { 
+        width: 100%; 
+        height: 350px; 
+        object-fit: cover; 
+        border-radius: 10px; 
+        margin-bottom: 20px; 
+    }
+    h1 { color: #007b5e; text-align: center; margin-bottom: 20px; }
+    h2 { margin-top: 25px; color: #004d40; }
+    ul { margin-left: 20px; }
+    p { margin: 10px 0; }
+    .section { margin-bottom: 25px; }
+    .btn-download {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 20px;
+        background: #007bff;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: bold;
+        transition: background 0.3s ease;
+    }
+    .btn-download:hover {
+        background: #0056b3;
+    }
+    .btn-wrapper {
+        text-align: center;
+        margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+            <a href="{{ url_for('dashboard') }}">Home</a>
+            <a href="{{ url_for('prediction') }}">Predict</a>
+            <a href="{{ url_for('disease') }}">Disease</a>
+            <a href="{{ url_for('symptoms') }}">Symptoms</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+    </nav>
+  </header>
+
+  <div class="disease-container">
+    <h1>Insomnia Disorder</h1>
+    <img src="{{ url_for('static', filename='images/insomia html.png') }}" alt="Insomnia">
+
+    <div class="section">
+      <h2>Definition</h2>
+      <p>Insomnia disorder is characterized by persistent difficulty in initiating or maintaining sleep, or experiencing non-restorative sleep, despite adequate opportunity. It must be accompanied by significant distress or impairment in social, occupational, or cognitive functioning. Unlike occasional sleeplessness, insomnia is a chronic condition that can last for weeks or months, and it often becomes self-perpetuating when anxiety about sleep itself worsens the problem.</p>
+    </div>
+
+    <div class="section">
+      <h2>Causes and Contributing Factors</h2>
+      <ul>
+        <li><b>Psychological Factors:</b> Stress, depression, anxiety, PTSD.</li>
+        <li><b>Physiological & Medical:</b> Chronic pain, GERD, asthma, heart conditions, hormonal imbalance.</li>
+        <li><b>Substances & Medications:</b> Caffeine, nicotine, alcohol, corticosteroids, antidepressants.</li>
+        <li><b>Environmental & Behavioral:</b> Irregular sleep routines, screen overuse, poor sleep environment.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Risk Factors</h2>
+      <ul>
+        <li><b>Age:</b> More common in older adults due to circadian rhythm changes.</li>
+        <li><b>Gender:</b> Women are at higher risk, especially during hormonal transitions.</li>
+        <li><b>Lifestyle:</b> Sedentary habits, irregular schedules, excessive screen time.</li>
+        <li><b>Family History:</b> Genetic predisposition may contribute.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Complications of Chronic Insomnia</h2>
+      <ul>
+        <li>Cognitive issues: poor concentration, memory impairment.</li>
+        <li>Mental health risks: depression, anxiety, substance misuse.</li>
+        <li>Physical health: hypertension, obesity, diabetes, heart disease.</li>
+        <li>Reduced quality of life and work performance.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Precautions and Preventive Strategies</h2>
+      <ul>
+        <li><b>Sleep Hygiene:</b> Regular sleep schedule, calming bedtime routine, bed only for sleep/intimacy.</li>
+        <li><b>Lifestyle:</b> Limit caffeine, alcohol, nicotine; exercise (not near bedtime); balanced diet.</li>
+        <li><b>Environment:</b> Quiet, dark, cool bedroom; blackout curtains; white noise if needed.</li>
+        <li><b>Stress Management:</b> Meditation, yoga, relaxation exercises, therapy if needed.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Management & When to Seek Help</h2>
+      <p><b>Cognitive Behavioral Therapy for Insomnia (CBT-I)</b> is the gold-standard non-drug treatment, addressing poor sleep beliefs and behaviors.</p>
+      <p><b>Medication:</b> Short-term use of sedative-hypnotics or melatonin receptor agonists may be prescribed by a doctor.</p>
+      <p><b>Professional Help:</b> Seek care if insomnia occurs at least 3 nights per week for 3 months or more, or if daytime functioning is severely impaired.</p>
+    </div>
+
+  </div>
+</body>
+</html>

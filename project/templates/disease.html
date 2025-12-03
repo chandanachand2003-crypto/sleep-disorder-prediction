@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sleep Disorders</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #ff6600;
+            padding: 15px;
+        }
+
+        header nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .top-banner {
+    width: 100%;
+    height: 75vh; /* 👈 Adjust: 50vh = half screen, 60vh = bigger */
+    overflow: hidden;
+}
+
+.top-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* fills space without stretching */
+    display: block;
+}
+
+
+        /* Disease container */
+        .disease-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            padding: 40px;
+        }
+
+        .disease-card {
+            padding: 60px 20px;
+            border-radius: 15px;
+            color: white;
+            font-size: 1.3rem;
+            text-align: center;
+            font-weight: bold;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .disease-card:hover {
+            transform: scale(1.08);
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+        }
+
+        /* Gradient backgrounds */
+        .insomnia {
+            background: linear-gradient(135deg, #5bbcbd, #040404);
+        }
+        .apnea {
+            background: linear-gradient(135deg,#4a4adb, #1f1d1a);
+        }
+        .narcolepsy {
+            background: linear-gradient(135deg,#b43ccc, #10100f);
+        }
+        .restless{
+            background: linear-gradient(135deg, #ef4997, #393733);
+            color: #fffdfd;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="{{ url_for('dashboard') }}">Home</a>
+            <a href="{{ url_for('prediction') }}">Predict</a>
+            <a href="{{ url_for('disease') }}">Disease</a>
+            <a href="{{ url_for('symptoms') }}">Symptoms</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+
+        </nav>
+    </header>
+
+    
+    <!-- Four disease cards -->
+    <section class="disease-container">
+        <a href="{{ url_for('insomnia') }}" class="disease-card insomnia">Insomnia</a>
+        <a href="{{ url_for('apnea') }}" class="disease-card apnea">Sleep Apnea</a>
+        <a href="{{ url_for('narcolepsy') }}" class="disease-card narcolepsy">Narcolepsy</a>
+        <a href="{{ url_for('restless') }}" class="disease-card restless">Restless Leg Syndrome</a>
+    </section>
+    <!-- Top half image -->
+    <div class="top-banner">
+        <img src="{{ url_for('static', filename='images/sleep_banner.png') }}" alt="Sleep Disorders Banner">
+    </div>
+
+</body>
+</html>
